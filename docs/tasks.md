@@ -1,0 +1,46 @@
+# GitHub Profile README — Tasks
+
+> **What this document is for:** It answers *what do we do next?* It splits the approved design into small, verifiable steps and tracks progress against them.
+
+Last updated: 2026-12-16
+
+## Phase 1 — Build and publish the profile
+
+Goal: `https://github.com/OllieRumbol` shows the approved profile, and every check in plan section 5.2 has passed.
+
+The repository has no test code (plan section 2.3). Scripts that run the checks stay out of the repository. Each pull request holds the results, with the widths, themes and browsers they cover.
+
+- [ ] **T1 — Draw the banner, the buttons and the spacing image**
+  - Refs: spec 5.1.1 items 1 and 2, spec 5.2 items 2 and 5, plan 2.1, plan 2.2, plan 2.4, plan 4, plan 5.2 check 5
+  - Depends on: the three planning documents, the mockup and the five approved images are on `main` (plan 6)
+  - Done when:
+    - The eight new files in plan 2.1 are in `docs/design/images/`: the banner, six button files and `card-gap.svg`.
+    - The banner shows the exact words in spec 5.1.1 item 1, and looks like the mockup at 846 and 293 pixels wide. No text is cut off at 278 pixels.
+    - Plan 5.2 check 5 passes: the text in the banner and in all six button files has enough contrast.
+    - The light buttons are readable on a dark page.
+    - The SVG files have no script and load nothing from outside.
+    - "Automatically delete head branches" is on. The owner turns it on (plan 6).
+  - Verify: `git grep -nEi "<script|<image|<foreignObject|href=|@import|url\(['\"]?(http|//)" -- "docs/design/images/*.svg"` finds nothing. `git ls-files docs/design/images` lists 13 files. `gh api repos/OllieRumbol/OllieRumbol --jq .delete_branch_on_merge` returns `true` after the owner's step.
+  - Notes:
+
+- [ ] **T2 — Write `README.md` and publish it**
+  - Refs: spec 5.1.1, spec 5.2, spec 5.4, plan 2.2, plan 2.3, plan 4, plan 5.2 checks 1 to 6, plan 6
+  - Depends on: T1
+  - Done when:
+    - `README.md` has every part in spec 5.1.1, in that order, with the exact words, links and alt texts.
+    - Plan 5.2 checks 1 to 5 pass on the branch, using the HTML that GitHub makes from it.
+    - Plan 5.2 check 6 passes on the day of the merge.
+    - The owner has opened the LinkedIn link, and it shows their profile.
+    - The owner has seen pictures of the page at desktop and phone width, in both themes, and approved them. The merge makes the page public.
+  - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
+  - Notes:
+
+- [ ] **T3 — Check the live profile**
+  - Refs: spec 5.2 items 1, 2 and 5, spec 5.4 item 4, spec 8, plan 3, plan 5.2 checks 7 and 8, plan 7
+  - Depends on: T2, merged
+  - Done when:
+    - Plan 5.2 check 7 passes on the live profile.
+    - The owner has looked at the profile in the GitHub mobile app, in the light and dark themes (plan 5.2 check 8). Each fault is fixed, or the owner accepts it.
+    - Every item in spec 8 is true.
+  - Verify: `gh api repos/OllieRumbol/OllieRumbol/readme --jq .path` returns `README.md`. Open `https://github.com/OllieRumbol` at 1280 × 800, signed out, and run plan 5.2 check 7.
+  - Notes:
