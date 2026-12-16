@@ -1,0 +1,261 @@
+<!doctype html>
+<!--
+  Design for the profile README (OllieRumbol/OllieRumbol).
+
+  The requirements are in docs/spec.md. Where this mockup and the spec or the plan differ,
+  the spec and the plan win.
+
+  Approved by the owner on 2026-11-23, from drawings in the session:
+  * The banner colours.
+  * The spacing rule: 24px between parts, 16px between blocks, 8px between lines, and
+    4px between a heading and the line that belongs to it.
+
+  Approved by the owner on 2026-12-16:
+  * The experience section: two job cards, with their pictures and words.
+  * The "How I build" section, after the cards.
+  * The screenshots, the problem lines and the facts lines on the two project cards.
+  * The dedication on the Draughts Game card.
+  * The dark theme. The banner keeps the same colours.
+  * No "Recently shipped" list.
+  * The whole page, with the spec.
+
+  The text size and the width are GitHub's own, measured on a public profile on 2026-12-16:
+  14px text in a column 846px wide.
+
+  Where this mockup differs from the real profile:
+  * It uses CSS for the layout. GitHub removes inline styles from a README, so the plan
+    decides how the real page gets this look.
+  * GitHub draws a card as a table with square corners, and shows its text in one size and colour.
+  * The bar with the theme button is part of the mockup only.
+-->
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile README design</title>
+<style>
+  :root {
+    color-scheme: light dark;
+
+    /* GitHub's own page colours, close to its light and dark themes. */
+    --page: light-dark(#ffffff, #0d1117);
+    --text: light-dark(#1f2328, #f0f6fc);
+    --text-secondary: light-dark(#59636e, #9198a1);
+    --link: light-dark(#0969da, #4493f8);
+    --border: light-dark(#d1d9e0, #3d444d);
+    --label: light-dark(#eff1f3, #212830);
+
+    /* This project's colours. They are the same in both themes. */
+    --banner: #2C2C2A;
+    --banner-pattern: #854F0B;
+    --banner-name: #F1EFE8;
+    --banner-role: #FAC775;
+
+    --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 16px;
+    background: var(--page);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  p, ul { margin: 0; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .mockup-bar {
+    max-width: 888px;
+    margin: 0 auto 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    font-size: 12px;
+    color: var(--text-secondary);
+  }
+  .mockup-bar button { font: inherit; padding: 4px 12px; white-space: nowrap; cursor: pointer; }
+
+  .readme {
+    max-width: 888px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .file-name { font-size: 12px; color: var(--text-secondary); font-family: var(--mono); margin-bottom: -8px; }
+  .column { display: flex; flex-direction: column; }
+  .heading { font-weight: 600; }
+  .section-heading { font-size: 20px; line-height: 1.25; }
+
+  .banner { position: relative; overflow: hidden; border-radius: 6px; padding: 24px 20px; background: var(--banner); }
+  .banner-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.18;
+    background-image: conic-gradient(var(--banner-pattern) 25%, transparent 0 50%, var(--banner-pattern) 0 75%, transparent 0);
+    background-size: 40px 40px;
+  }
+  .banner-text { position: relative; gap: 4px; }
+  .banner-name { font-size: 28px; line-height: 1.25; font-weight: 600; color: var(--banner-name); }
+  .banner-role { font-size: 14px; font-family: var(--mono); color: var(--banner-role); }
+
+  .buttons { display: flex; gap: 8px; flex-wrap: wrap; }
+  .button { font-size: 14px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 6px; color: var(--text); white-space: nowrap; }
+
+  .experience { gap: 16px; }
+  .experience ul { padding-left: 20px; gap: 8px; }
+  .dates { font-size: 12px; font-family: var(--mono); padding: 3px 6px; border-radius: 6px; background: var(--label); }
+  .more { font-size: 14px; }
+
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 16px; }
+  .card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
+  .screenshot { display: block; padding: 16px 16px 0; }
+  .screenshot img { display: block; width: 100%; height: auto; }
+  :root[data-theme="light"] .dark-only, :root[data-theme="dark"] .light-only { display: none; }
+  .card-body { padding: 16px; gap: 8px; flex: 1; }
+  .card-name { font-size: 16px; }
+  .card-description, .dedication { font-size: 14px; color: var(--text-secondary); }
+  .dedication { font-style: italic; }
+  .card-stack { font-size: 13px; }
+  .card-facts { font-size: 13px; color: var(--text-secondary); }
+  .card-links { font-size: 13px; margin-top: auto; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  .card-links a { white-space: nowrap; }
+
+  .below { max-width: 888px; margin: 16px auto 0; font-size: 12px; color: var(--text-secondary); text-align: center; }
+</style>
+<script>
+  function setTheme(theme) {
+    document.documentElement.dataset.theme = theme;
+    document.documentElement.style.colorScheme = theme;
+  }
+  setTheme(matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+</script>
+</head>
+<body>
+
+<div class="mockup-bar">
+  <span>Mockup. The bar is not part of the profile.</span>
+  <button type="button" id="theme">Switch theme</button>
+</div>
+
+<main class="readme">
+  <p class="file-name">OllieRumbol / README.md</p>
+
+  <section class="banner" aria-label="Banner">
+    <div class="banner-pattern"></div>
+    <div class="column banner-text">
+      <p class="banner-name">Hi, I'm Ollie</p>
+      <p class="banner-role">Full-stack developer · C#, .NET, React, TypeScript and Azure</p>
+    </div>
+  </section>
+
+  <nav class="buttons" aria-label="Links">
+    <a class="button" href="https://ollierumbol.github.io/portfolio/">Portfolio</a>
+    <a class="button" href="https://www.linkedin.com/in/oliver-bourne-a17aa91a3/">LinkedIn</a>
+    <a class="button" href="https://ollierumbol.github.io/draughtsgame">Play draughts</a>
+  </nav>
+
+  <section class="column experience" aria-label="Experience">
+    <p class="heading section-heading">Experience</p>
+    <div class="cards">
+      <article class="card">
+        <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#logistics">
+          <img src="images/logistics-uk.svg" width="380" height="168" alt="Drawing of a driver licence with a tick, next to a lorry">
+        </a>
+        <div class="column card-body">
+          <p class="heading card-name">Logistics UK</p>
+          <div class="job">
+            <p><strong>Full Stack Developer</strong></p>
+            <p>Vision, its platform for driver and fleet compliance</p>
+            <p><span class="dates">March 2023 – now</span></p>
+          </div>
+          <ul class="column">
+            <li><strong>Delivered two new products to hard deadlines.</strong> Driver licence and grey fleet checks, both on time in 2025.</li>
+            <li><strong>Helped the same team take on more work.</strong> AI now reads the first email about each Penalty Charge Notice.</li>
+            <li><strong>Raised the standard.</strong> I introduced Dapper, now used in almost every microservice. I also mentor new starters, and I have been scrum master.</li>
+          </ul>
+          <p class="card-stack">C# · Azure · SQL Server · React · React&nbsp;Native</p>
+          <p class="card-links"><a href="https://ollierumbol.github.io/portfolio/experience/#logistics">My work at Logistics UK</a></p>
+        </div>
+      </article>
+      <article class="card">
+        <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">
+          <img src="images/pagesuite.svg" width="380" height="168" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown">
+        </a>
+        <div class="column card-body">
+          <p class="heading card-name">PageSuite</p>
+          <div class="job">
+            <p><strong>Junior Developer to Backend Team Lead</strong></p>
+            <p>Digital publishing for publishers around the world</p>
+            <p><span class="dates">June 2020 – March 2023</span></p>
+          </div>
+          <ul class="column">
+            <li><strong>Went from junior developer to leading three teams.</strong> Team lead in under two years, then about 10 people, including a technical lead.</li>
+            <li><strong>Set the technical direction.</strong> I made the case for modern .NET, and new work used it.</li>
+            <li><strong>Cut sign-in set-up from days to hours.</strong> I built a single sign-on gateway for every product.</li>
+          </ul>
+          <p class="card-stack">C# · .NET · AWS · TypeScript</p>
+          <p class="card-links"><a href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">My work at PageSuite</a></p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="column experience" aria-label="Projects">
+    <p class="heading section-heading">Projects</p>
+    <div class="cards">
+    <article class="card">
+      <a class="screenshot" href="https://ollierumbol.github.io/draughtsgame">
+        <img class="light-only" src="images/draughts-game-light.png" width="1080" height="600" alt="A draughts game in progress on the live site">
+        <img class="dark-only" src="images/draughts-game-dark.png" width="1080" height="600" alt="A draughts game in progress on the live site">
+      </a>
+      <div class="column card-body">
+        <p class="heading card-name">Draughts Game</p>
+        <p class="card-description">A draughts game for the web. Play a friend on one device, or my C# engine at three levels.</p>
+        <p class="dedication">Played by my family's house rules, in memory of my grandad, Ernest Rumbol.</p>
+        <p class="card-description">No ready-made engine plays these rules, so I built one. On Hard, it searches as deep as it can in one second.</p>
+        <p class="card-stack">React · TypeScript · C# engine on Azure</p>
+        <p class="card-facts">Alpha-beta search · Unit and end-to-end tests · CI</p>
+        <p class="card-links"><a href="https://ollierumbol.github.io/draughtsgame">Live site</a><a href="https://github.com/OllieRumbol/DraughtsGameFunction">Engine code</a><a href="https://github.com/OllieRumbol/draughtsgame/blob/main/docs/spec.md">How it was built</a><a href="https://github.com/OllieRumbol/draughtsgame/pulls?q=is%3Apr+is%3Amerged">Merged PRs</a></p>
+      </div>
+    </article>
+    <article class="card">
+      <a class="screenshot" href="https://ollierumbol.github.io/JWTValidator/">
+        <img src="images/jwt-validator.png" width="1280" height="711" alt="The home page of the JWT Validator documentation site">
+      </a>
+      <div class="column card-body">
+        <p class="heading card-name">JWT Validator</p>
+        <p class="card-description">A C# library that makes it simple to validate JWTs, such as ID tokens from an OpenID Connect sign-in.</p>
+        <p class="card-description">Microsoft's own types for this are powerful, but hard to use correctly.</p>
+        <p class="card-stack">C# · .NET 10</p>
+        <p class="card-facts">Over 3,000 NuGet downloads · Tests · CI</p>
+        <p class="card-links"><a href="https://www.nuget.org/packages/JWTValidator">NuGet</a><a href="https://ollierumbol.github.io/JWTValidator/">Docs</a><a href="https://github.com/OllieRumbol/ID_Token-JWT_Validator/blob/main/docs/spec.md">How it was built</a><a href="https://github.com/OllieRumbol/ID_Token-JWT_Validator/pulls?q=is%3Apr+is%3Amerged">Merged PRs</a></p>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="column experience how" aria-label="How I build">
+    <p class="heading section-heading">How I build</p>
+    <p>I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when it is done. I approve the specification, plan and tasks before any code. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason.</p>
+    <p class="more"><a href="https://ollierumbol.github.io/portfolio/claude/">Read how I work with Claude</a></p>
+  </section>
+</main>
+
+<p class="below">Pinned repositories and the contribution graph follow, placed by GitHub</p>
+
+<script>
+  document.getElementById("theme").addEventListener("click", () => {
+    setTheme(document.documentElement.dataset.theme === "dark" ? "light" : "dark");
+  });
+</script>
+</body>
+</html>
