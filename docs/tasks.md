@@ -22,8 +22,9 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - "Automatically delete head branches" is on. The owner turns it on (plan 6).
   - Verify: `git grep -nEi "<script|<image|<foreignObject|href=|@import|url\(['\"]?(http|//)" -- "docs/design/images/*.svg"` finds nothing. `git ls-files docs/design/images` lists 13 files. `gh api repos/OllieRumbol/OllieRumbol --jq .delete_branch_on_merge` returns `true` after the owner's step.
   - Notes:
-    - Differences from the spec, the plan and the mockup: none that need an answer. The banner is 112 pixels high (plan 2.2). The mockup is 108 on a desktop and 129 on a phone. The text spacing is the mockup's.
+    - Differences from the spec, the plan and the mockup: none that need an answer. The banner is 112 pixels high (plan 2.2). The mockup is 108 on a desktop and 129 on a phone. The space between the lines of text is the mockup's: 25 pixels, and 21 between the two role lines on a phone.
     - For T2: the three buttons and two spaces are 276 pixels wide. The narrowest column tested is 278, so use one space between them and no margin.
+    - For T3, from the review: in the GitHub mobile app, check that the banner shows one layout, not two on top of each other.
     - Waiting for the owner: "Automatically delete head branches" is off. The task is not ticked until it is on.
 
 - [ ] **T2 — Write `README.md` and publish it**
