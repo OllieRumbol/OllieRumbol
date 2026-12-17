@@ -38,6 +38,10 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - The owner has seen pictures of the page at desktop and phone width, in both themes, and approved them. The merge makes the page public.
   - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
   - Notes:
+    - Differences from the spec, the plan, the mockup and the approved words: none that need an answer. The links on a project card have " · " between them, and the buttons are 4 pixels apart. Both are in the whole-page picture that the owner approved on 2026-12-16.
+    - The owner opened the LinkedIn link on 2026-12-17, and it shows their profile. LinkedIn refuses automated requests.
+    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones show all three on one row.
+    - Waiting for the owner: approve the pictures of the page. The task is not ticked until then.
 
 - [ ] **T3 — Check the live profile**
   - Refs: spec 5.2 items 1, 2 and 5, spec 5.4 item 4, spec 8, plan 3, plan 5.2 checks 7 and 8, plan 7
