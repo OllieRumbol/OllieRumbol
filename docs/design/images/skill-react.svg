@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 134 138" width="134" height="138">
+<defs>
+<pattern id="q" width="40" height="40" patternUnits="userSpaceOnUse">
+<path d="M20 0h20v20h-20zM0 20h20v20H0z" fill="#854F0B" opacity="0.22"/>
+</pattern>
+</defs>
+<rect width="134" height="138" rx="6" fill="#2C2C2A"/>
+<rect width="134" height="138" rx="6" fill="url(#q)"/>
+<circle cx="67" cy="51.2" r="32" fill="#c9c3b4"/>
+<circle cx="67" cy="48" r="32" fill="#F1EFE8"/>
+<circle cx="67" cy="48" r="25.6" fill="none" stroke="#854F0B" stroke-opacity=".5" stroke-width="1.5"/>
+<g transform="translate(67 48)">
+<g fill="none" stroke="#2C2C2A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M-9-8l-8 8 8 8M9-8l8 8-8 8M4-12l-8 24"/>
+</g>
+</g>
+<text x="67" y="106" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-weight="600" font-size="15" fill="#F1EFE8">React</text>
+<text x="67" y="125" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#FAC775">The game board</text>
+</svg>
