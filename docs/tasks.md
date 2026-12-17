@@ -27,7 +27,7 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - For T3, from the review: in the GitHub mobile app, check that the banner shows one layout, not two on top of each other.
     - Evidence: pull request #4.
 
-- [ ] **T2 — Write `README.md` and publish it**
+- [x] **T2 — Write `README.md` and publish it**
   - Refs: spec 5.1.1, spec 5.2, spec 5.3, spec 5.4, spec 8, plan 2.1, plan 2.2, plan 2.3, plan 2.4, plan 4, plan 5.2 checks 1 to 6, plan 6
   - Depends on: T1
   - Done when:
@@ -42,10 +42,11 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - The title and description of pull request #5 match the new page.
   - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. `git ls-files docs/design/images` lists 19 files. The `git grep` command in T1 finds nothing. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
   - Notes:
-    - On 2026-12-17 the owner chose cards without borders, then a page with projects first and no experience section. The spec and the plan changed with it, on this task's branch. `card-gap.svg` from T1 is deleted, because nothing uses it.
-    - The new page is on the branch. Do not merge pull request #5 until this task is ticked: the owner still has to approve the pictures of the real page.
-    - The owner opened the LinkedIn link on 2026-12-17, and it shows their profile. LinkedIn refuses automated requests.
+    - On 2026-12-17 the owner chose cards without borders, and a page with projects first and no experience section. The spec and the plan changed with it. `card-gap.svg` from T1 is deleted, because nothing uses it.
+    - The owner approved the pictures of the real page on 2026-12-17, with a new opening line.
+    - Plan 5.2 check 6 passed on 2026-12-17. If the merge is on a later day, run it again first.
     - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row.
+    - Evidence: pull request #5.
 
 - [ ] **T3 — Check the live profile**
   - Refs: spec 5.2 items 1, 2 and 5, spec 5.4 item 4, spec 8, plan 3, plan 5.2 checks 7 and 8, plan 7
