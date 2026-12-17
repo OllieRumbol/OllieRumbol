@@ -59,6 +59,6 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
   - Verify: `gh api repos/OllieRumbol/OllieRumbol/readme --jq .path` returns `README.md`. Open `https://github.com/OllieRumbol` at 1280 × 800, signed out, and run plan 5.2 check 7. The owner does plan 5.2 check 8 on a phone.
   - Notes:
     - Plan 5.2 check 7 passed on the live profile on 2026-12-17, signed out, in both themes: the buttons end 390 pixels down, and the window is 800 high.
-    - Plan 5.2 check 8 is open. On 2026-12-17 the owner looked in the GitHub mobile app, and the README was not on the profile there. GitHub's documentation does not say if the app shows a profile README. Next step: the owner opens another profile that has a README in the app, to see if the app shows any.
+    - Plan 5.2 check 8: on 2026-12-17 the owner found the README in the GitHub mobile app and said that everything looks good. The profile there shows only the start, and "more" opens the rest. Open: the owner has not said that they looked in both themes.
     - Every item in spec 8 passed in browsers on the live profile on 2026-12-17. Nothing on the page changed.
     - Evidence: pull request #6.
