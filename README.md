@@ -56,7 +56,7 @@ C# · .NET · AWS · TypeScript
 
 A draughts game for the web. Play a friend on one device, or my C# engine at three levels.
 
-Played by my family's house rules, in memory of my grandad, Ernest Rumbol.
+*Played by my family's house rules, in memory of my grandad, Ernest Rumbol.*
 
 No ready-made engine plays these rules, so I built one. On Hard, it searches as deep as it can in one second.
 
