@@ -228,10 +228,10 @@ THE PROFILE SHALL show these parts, in this order:
    | CI | On every change | <https://github.com/OllieRumbol/draughtsgame/blob/main/.github/workflows/ci.yml> |
 
    This project draws the pieces, in the banner's colours. They look the same in the light and dark themes. The full list of the owner's skills stays on the portfolio.
-7. **How I build.** A short section that says how the owner works with Claude. The commits in the featured projects already name Claude, so the profile explains who decides what. The owner approved the section and these words on 2026-12-16, and its place as the last section on 2026-12-17. The words are used exactly:
+7. **How I build.** A short section that says how the owner works with Claude. The commits in the featured projects already name Claude, so the profile explains who decides what. The owner approved the section on 2026-12-16, and its place as the last section and these final words on 2026-12-17. The words are used exactly:
 
    * Heading: "How I build"
-   * Text: "I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when it is done. I approve the specification, plan and tasks before any code. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason."
+   * Text: "I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when the work is done. I approve the specification, plan and tasks before any code is written. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason."
    * Links, in this order, with " · " between them. The owner approved the second on 2026-12-17:
      * "Read how I work with Claude", to <https://ollierumbol.github.io/portfolio/claude/>.
      * "See one real pull request", to <https://github.com/OllieRumbol/DraughtsGameFunction/pull/34>.

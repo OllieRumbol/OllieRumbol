@@ -62,6 +62,6 @@ Choose a piece to see the code.
 
 ## How I build
 
-I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when it is done. I approve the specification, plan and tasks before any code. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason.
+I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when the work is done. I approve the specification, plan and tasks before any code is written. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason.
 
 [Read how I work with Claude](https://ollierumbol.github.io/portfolio/claude/) · [See one real pull request](https://github.com/OllieRumbol/DraughtsGameFunction/pull/34)

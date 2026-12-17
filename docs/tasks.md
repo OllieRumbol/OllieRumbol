@@ -60,5 +60,5 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
   - Notes:
     - Plan 5.2 check 7 passed on the live profile on 2026-12-17, signed out, in both themes: the buttons end 390 pixels down, and the window is 800 high.
     - Plan 5.2 check 8: on 2026-12-17 the owner found the README in the GitHub mobile app and said that everything looks good. The profile there shows only the start, and "more" opens the rest. Open: the owner has not said that they looked in both themes.
-    - Every item in spec 8 passed in browsers on the live profile on 2026-12-17. Nothing on the page changed.
+    - Every item in spec 8 passed in browsers on the live profile on 2026-12-17. After that, the owner approved two small wording changes in "How I build".
     - Evidence: pull request #6.
