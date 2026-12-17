@@ -64,7 +64,7 @@ Each method was tested on 2026-12-16, and the cards again on 2026-12-17, with sa
 | Space below a picture | Each file has an empty, clear strip at the bottom, 14 pixels high at a width of 380. GitHub removes the attributes that could add this space. Without it, the picture touches the card's name on a phone. |
 | Dates | Inline code, which GitHub shows as a small grey label. |
 | Technology names | `React&nbsp;Native`, so that the name does not split over two lines on a phone. |
-| Screenshots and job pictures | `<picture>` inside a link. The Draughts Game screenshot also has sources for its dark version. The rounded corners and the thin outline of a screenshot are part of its file, because GitHub removes styles. |
+| Screenshots and job pictures | `<picture>` inside a link. The Draughts Game screenshot also has sources for its dark version (see below). The rounded corners and the thin outline of a screenshot are part of its file, because GitHub removes styles. |
 | Images that are not links | Inside `<picture>`. Otherwise GitHub makes the image a link to its own file. |
 
 The shape of a job card:
@@ -82,6 +82,17 @@ The shape of a job card:
 ```
 
 The `<br clear="all">` must stay. Without it, the next card starts beside the picture when the words are shorter than the picture.
+
+The Draughts Game picture has four sources, in this order:
+
+| Window | Theme rule | File |
+| --- | --- | --- |
+| Up to 1199 pixels | `(prefers-color-scheme:dark)`, with no space | Dark, no density |
+| Up to 1199 pixels | None | Light, no density |
+| Any | `(prefers-color-scheme: dark)`, with a space | Dark, density |
+| From 1200 pixels | None | Light, density |
+
+The order and the missing space matter. When a visitor fixes GitHub to one theme, GitHub's own script replaces every rule that has the text `prefers-color-scheme: dark`, and the width in that rule is lost. With this order the picture has the right size for every visitor. On a window of up to 1199 pixels, the picture follows the theme of the visitor's system, not a theme fixed in GitHub. Checked on 2026-12-17.
 
 ### 2.3 Key decisions
 
@@ -152,7 +163,7 @@ The repository has no test code (section 2.3). Each check runs while the page is
 | 1 | Every approved word, alt text and link in the spec is in `README.md`, exactly | Before the merge | 5.1.1, 5.2 item 3 | A typing mistake or a lost line |
 | 2 | Every link answers with status 200, and the two job links open the right job. The owner opens the LinkedIn link. | Before the merge | 8 | A broken link |
 | 3 | Every image loads on the branch's own page on github.com | Before the merge | 5.4 item 3 | A wrong path, or an SVG that GitHub refuses |
-| 4 | At 360, 375, 768, 1280 and 1920 pixels, in both themes, in Chromium and WebKit: no sideways scrolling, no parts on top of each other, pictures beside the words or above them, text size on a phone. Also 1199 and 1200 pixels, where the layout changes. At 1280, the browser shows its scrollbar. | Before the merge | 5.2 items 2 and 5 | A layout that breaks on one size |
+| 4 | At 360, 375, 768, 1280 and 1920 pixels, in both themes, in Chromium and WebKit: no sideways scrolling, no parts on top of each other, pictures beside the words or above them, text size on a phone. Also 1199 and 1200 pixels, where the layout changes, and with GitHub fixed to one theme. At 1280, the browser shows its scrollbar. | Before the merge | 5.2 items 2 and 5 | A layout that breaks on one size |
 | 5 | Contrast of the text in the banner and the buttons | Before the merge | 5.2 item 2 | Text that is hard to read |
 | 6 | The facts are still true in their sources | On the day of the merge | 8 | An old fact |
 | 7 | On the real profile, the banner and buttons show without scrolling | After the merge | 5.2 item 1 | A banner that is too tall |

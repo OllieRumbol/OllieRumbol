@@ -38,7 +38,7 @@ C# · .NET · AWS · TypeScript
 
 ## Projects
 
-<a href="https://ollierumbol.github.io/draughtsgame"><picture><source media="(min-width: 1200px) and (prefers-color-scheme: dark)" srcset="docs/design/images/draughts-game-dark.png 2.842x"><source media="(min-width: 1200px)" srcset="docs/design/images/draughts-game-light.png 2.842x"><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/draughts-game-dark.png"><img src="docs/design/images/draughts-game-light.png" align="right" alt="A draughts game in progress on the live site"></picture></a>
+<a href="https://ollierumbol.github.io/draughtsgame"><picture><source media="(max-width: 1199px) and (prefers-color-scheme:dark)" srcset="docs/design/images/draughts-game-dark.png"><source media="(max-width: 1199px)" srcset="docs/design/images/draughts-game-light.png"><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/draughts-game-dark.png 2.842x"><source media="(min-width: 1200px)" srcset="docs/design/images/draughts-game-light.png 2.842x"><img src="docs/design/images/draughts-game-light.png" align="right" alt="A draughts game in progress on the live site"></picture></a>
 
 ### Draughts Game
 
