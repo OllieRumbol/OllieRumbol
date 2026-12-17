@@ -40,7 +40,7 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
   - Notes:
     - Differences from the spec, the plan, the mockup and the approved words: none that need an answer. The links on a project card have " · " between them, and the buttons are 4 pixels apart. Both are in the whole-page picture that the owner approved on 2026-12-16.
     - The owner opened the LinkedIn link on 2026-12-17, and it shows their profile. LinkedIn refuses automated requests.
-    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones show all three on one row.
+    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row. The two cards touch when the page is 1235 to 1256 pixels wide. Both are accepted.
     - Waiting for the owner: approve the pictures of the page. The task is not ticked until then.
 
 - [ ] **T3 — Check the live profile**
