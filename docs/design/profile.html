@@ -8,7 +8,8 @@
   Approved by the owner on 2026-11-23, from drawings in the session:
   * The banner colours.
   * The spacing rule: 24px between parts, 16px between blocks, 8px between lines, and
-    4px between a heading and the line that belongs to it.
+    4px between a heading and the line that belongs to it. Since 2026-12-17 there are 40px between
+    two cards, because they have no borders to keep them apart.
 
   Approved by the owner on 2026-12-16:
   * The experience section: two job cards, with their pictures and words.
@@ -120,7 +121,7 @@
   .dates { font-size: 12px; font-family: var(--mono); padding: 3px 6px; border-radius: 6px; background: var(--label); }
   .more { font-size: 14px; }
 
-  .cards { display: flex; flex-direction: column; gap: 24px; }
+  .cards { display: flex; flex-direction: column; gap: 40px; }
   .card { display: grid; grid-template-columns: 1fr 380px; gap: 16px 20px; align-items: start; }
   .card ul { grid-column: 1 / -1; }
   .screenshot { display: block; grid-column: 2; grid-row: 1; }
@@ -179,7 +180,7 @@
     <div class="cards">
       <article class="card">
         <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#logistics">
-          <img src="images/logistics-uk.svg" width="760" height="364" alt="Drawing of a driver licence with a tick, next to a lorry">
+          <img src="images/logistics-uk.svg" width="1140" height="546" alt="Drawing of a driver licence with a tick, next to a lorry">
         </a>
         <div class="column card-body">
           <p class="heading card-name">Logistics UK</p>
@@ -199,7 +200,7 @@
       </article>
       <article class="card">
         <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">
-          <img src="images/pagesuite.svg" width="760" height="364" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown">
+          <img src="images/pagesuite.svg" width="1140" height="546" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown">
         </a>
         <div class="column card-body">
           <p class="heading card-name">PageSuite</p>

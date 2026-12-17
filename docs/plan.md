@@ -60,17 +60,18 @@ Each method was tested on 2026-12-16, and the cards again on 2026-12-17, with sa
 | Link buttons | One SVG for each button and theme, 33 pixels high, inside a link. `<picture>` chooses the light or dark file. All three are on one line of the file, because a line break can put them on separate rows. |
 | Headings | Markdown headings: `##` for a section and `###` for a card's name. |
 | Cards | The picture comes first, with `align="right"`, so the words go beside it. `<br clear="all">` ends the part beside the picture: after the link on a job card, and after the links on a project card. Everything is Markdown except the picture and the line breaks. |
-| Width of a picture | 380 pixels when the window is 1200 pixels wide or more. A `<source media="(min-width: 1200px)">` gives the file a density, such as `2x`, and the browser divides the file's width by it. On a narrower window the same file has no density, so it fills the column and the words go below it. |
+| Width of a picture | 380 pixels when the window is 1200 pixels wide or more. A `<source media="(min-width: 1200px)">` gives the file a density, such as `3x`, and the browser divides the file's width by it. On a narrower window the same file has no density, so it fills the column and the words go below it. |
 | Space below a picture | Each file has an empty, clear strip at the bottom, 14 pixels high at a width of 380. GitHub removes the attributes that could add this space. Without it, the picture touches the card's name on a phone. |
+| Space between two cards | A line with only `<br>`, before the second card. Without it, on a window of about 900 to 1199 pixels, the second picture is closer to the card before it than to its own name. |
 | Dates | Inline code, which GitHub shows as a small grey label. |
-| Technology names | `React&nbsp;Native`, so that the name does not split over two lines on a phone. |
+| Names that stay on one line | `React&nbsp;Native` and `Merged&nbsp;PRs`. With a normal space, they can split over two lines on a phone. |
 | Screenshots and job pictures | `<picture>` inside a link. The Draughts Game screenshot also has sources for its dark version (see below). The rounded corners and the thin outline of a screenshot are part of its file, because GitHub removes styles. |
 | Images that are not links | Inside `<picture>`. Otherwise GitHub makes the image a link to its own file. |
 
 The shape of a job card:
 
 ```html
-<a href="..."><picture><source media="(min-width: 1200px)" srcset="docs/design/images/logistics-uk.svg 2x"><img src="docs/design/images/logistics-uk.svg" align="right" alt="..."></picture></a>
+<a href="..."><picture><source media="(min-width: 1200px)" srcset="docs/design/images/logistics-uk.svg 3x"><img src="docs/design/images/logistics-uk.svg" align="right" alt="..."></picture></a>
 
 ### Logistics UK
 
