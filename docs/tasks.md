@@ -43,7 +43,7 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
   - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. `git ls-files docs/design/images` lists 19 files. The `git grep` command in T1 finds nothing. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
   - Notes:
     - On 2026-12-17 the owner chose cards without borders, then a page with projects first and no experience section. The spec and the plan changed with it, on this task's branch. `card-gap.svg` from T1 is deleted, because nothing uses it.
-    - The branch and pull request #5 still hold the earlier page, with the experience section. Do not merge it until this task is ticked.
+    - The new page is on the branch. Do not merge pull request #5 until this task is ticked: the owner still has to approve the pictures of the real page.
     - The owner opened the LinkedIn link on 2026-12-17, and it shows their profile. LinkedIn refuses automated requests.
     - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row.
 

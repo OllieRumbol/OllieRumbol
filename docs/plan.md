@@ -71,8 +71,8 @@ Each method was tested on 2026-12-16, and the cards, the whiteboard and the skil
 | Names that stay on one line | `Merged&nbsp;PRs`. With a normal space, it can split over two lines on a phone. |
 | Card pictures | `<picture>` inside a link. The Draughts Game screenshot also has sources for its dark version (see below). The rounded corners and the thin outline of a screenshot are part of its file, because GitHub removes styles. `picktime.svg` is 1140 by 546 pixels, so its density is `3x`. |
 | Whiteboard | `<picture>` inside a link, with `width="100%"`. A `<source media="(max-width: 543px)">` gives the phone version. On a wider window the column is never less than about 380 pixels, so the words of the wide version are 13 pixels or more. |
-| Handwriting on the whiteboard | The words are drawn with Ink Free, a font that comes with Windows, and saved as two PNG files: 1692 by 500 pixels, and 879 by 786 for the phone. That is twice the widest column, and three times the column of a common phone, so they stay sharp. An SVG cannot be used, because an image cannot load a font, and a visitor may not have this one. |
-| Skill pieces | Six SVG files, each 134 by 142 pixels, with `width="134"` and inside its own link. The last 4 pixels of each are clear, to make the space between two rows. All six are on one line of the file, for the same reason as the buttons. |
+| Handwriting on the whiteboard | The words are drawn with Ink Free, a font that comes with Windows, and saved as two PNG files: 1692 by 476 pixels, and 879 by 750 for the phone. That is twice the widest column, and three times the column of a common phone, so they stay sharp. An SVG cannot be used, because an image cannot load a font, and a visitor may not have this one. |
+| Skill pieces | Six SVG files, each 134 by 138 pixels, with `width="134"` and inside its own link. GitHub adds about 5 pixels between two rows, and the space between two links adds about 4 beside each piece. All six are on one line of the file, for the same reason as the buttons. |
 | Images that are not links | Inside `<picture>`. Otherwise GitHub makes the image a link to its own file. |
 
 The shape of a card:

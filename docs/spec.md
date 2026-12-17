@@ -215,7 +215,7 @@ THE PROFILE SHALL show these parts, in this order:
 
    Each line has an empty tick box. On a wide window the whiteboard also has a small drawing of a touchpad, and of a piece that jumps over a king. A phone gets its own version of the picture, with larger words and no drawings. The picture looks the same in the light and dark themes. It links to the front page of the project, <https://github.com/OllieRumbol/TrackpadWhiteboard>.
 
-   Both lines are real plans. The whiteboard has an approved spec in `OllieRumbol/TrackpadWhiteboard`, and the draughts spec lists the rule option as a later feature. Checked on 2026-12-17.
+   Both lines are real plans. The whiteboard is planned in its own repository, `OllieRumbol/TrackpadWhiteboard`, and the draughts spec lists the rule option as a later feature. Checked on 2026-12-17.
 6. **Skills.** The heading "Skills", the line "Choose a piece to see the code.", then six pictures of a draughts piece, in this order. Each has a symbol, the name and the label. The C# piece has a crown. Each links to code that shows the skill. The owner approved the pieces, the labels and the links on 2026-12-17.
 
    | Name | Label | Links to |
