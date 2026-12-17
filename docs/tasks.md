@@ -48,7 +48,7 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row.
     - Evidence: pull request #5.
 
-- [ ] **T3 — Check the live profile**
+- [x] **T3 — Check the live profile**
   - Refs: spec 5.2 items 1, 2 and 5, spec 5.4 item 4, spec 8, plan 3, plan 5.2 checks 7 and 8, plan 7
   - Depends on: T2, merged
   - Done when:
@@ -61,3 +61,4 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - Plan 5.2 check 7 passed on the live profile on 2026-12-17, signed out, in both themes: the buttons end 390 pixels down, and the window is 800 high.
     - The owner looked at the live profile in the GitHub mobile app on 2026-12-17 and said that it looks right. No fault to fix or accept.
     - Every item in spec 8 was checked on the live profile on 2026-12-17. Nothing on the page changed.
+    - Evidence: pull request #6.
