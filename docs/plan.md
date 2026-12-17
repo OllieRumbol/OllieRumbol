@@ -81,7 +81,7 @@ The shape of a job card:
 - ...
 ```
 
-The `<br clear="all">` must stay. Without it, the next card starts beside the picture when the words are shorter than the picture.
+The `<br clear="all">` is a guard, so keep it. Today the words are a little taller than each picture. If an edit makes them shorter, the break keeps the next part below the picture.
 
 The Draughts Game picture has four sources, in this order:
 
