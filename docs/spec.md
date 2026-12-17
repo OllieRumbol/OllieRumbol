@@ -133,7 +133,7 @@ THE PROFILE SHALL show these parts, in this order:
    | Play draughts | <https://ollierumbol.github.io/draughtsgame>. Changed from the game section on 2026-12-16 (section 2.3). |
 
    There is no CV button. A public CV file would expose personal details. The owner decided this on 2026-11-20.
-3. **One line that says what the page is for.** The owner approved these words on 2026-12-17. They are used exactly: "These are the things I build myself, and why. For my work history, see my portfolio." The word "portfolio" links to <https://ollierumbol.github.io/portfolio/>.
+3. **One line that says what the page is for.** The owner approved these words on 2026-12-17. They are used exactly: "These are my own projects, and why I build them. For my work history, see my portfolio." The word "portfolio" links to <https://ollierumbol.github.io/portfolio/>.
 4. **Featured project cards.** The heading "Projects". Then three cards, one below the other, in the order below. They have no border. On a wide window the picture is on the right, beside the words. On a phone or a narrow window it is above them. The owner chose this layout on 2026-12-17. Each card has a picture of the project, its name, a one-line description, the problem it solves, its stack, a line of facts, and links. The owner chose the first two projects on 2026-11-20, and the third on 2026-12-17:
 
    * Draughts Game: `OllieRumbol/draughtsgame`

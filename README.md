@@ -2,7 +2,7 @@
 
 <a href="https://ollierumbol.github.io/portfolio/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/button-portfolio-dark.svg"><img src="docs/design/images/button-portfolio.svg" width="80" height="33" alt="Portfolio"></picture></a> <a href="https://www.linkedin.com/in/oliver-bourne-a17aa91a3/"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/button-linkedin-dark.svg"><img src="docs/design/images/button-linkedin.svg" width="78" height="33" alt="LinkedIn"></picture></a> <a href="https://ollierumbol.github.io/draughtsgame"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/button-play-draughts-dark.svg"><img src="docs/design/images/button-play-draughts.svg" width="110" height="33" alt="Play draughts"></picture></a>
 
-These are the things I build myself, and why. For my work history, see my [portfolio](https://ollierumbol.github.io/portfolio/).
+These are my own projects, and why I build them. For my work history, see my [portfolio](https://ollierumbol.github.io/portfolio/).
 
 ## Projects
 
