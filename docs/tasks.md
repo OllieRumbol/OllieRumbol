@@ -38,9 +38,10 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - The owner has seen pictures of the page at desktop and phone width, in both themes, and approved them. The merge makes the page public.
   - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
   - Notes:
-    - Differences from the spec, the plan, the mockup and the approved words: none that need an answer. The links on a project card have " · " between them, and the buttons are 4 pixels apart. Both are in the whole-page picture that the owner approved on 2026-12-16.
+    - On 2026-12-17 the owner chose a layout without borders, in place of the cards in tables. The spec, the plan, the mockup and the five pictures changed with it in this task. `card-gap.svg` from T1 is deleted, because nothing uses it.
+    - Other differences from the spec, the plan, the mockup and the approved words: none that need an answer. The links on a project card have " · " between them, and the buttons are 4 pixels apart. Both are in the whole-page picture that the owner approved on 2026-12-16.
     - The owner opened the LinkedIn link on 2026-12-17, and it shows their profile. LinkedIn refuses automated requests.
-    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row. The two cards touch when the page is 1235 to 1256 pixels wide. Both are accepted.
+    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row. In the GitHub mobile app, check that each picture is above its words.
     - Waiting for the owner: approve the pictures of the page. The task is not ticked until then.
 
 - [ ] **T3 — Check the live profile**

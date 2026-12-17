@@ -4,9 +4,7 @@
 
 ## Experience
 
-<table align="left"><tr><td width="400">
-
-<a href="https://ollierumbol.github.io/portfolio/experience/#logistics"><img src="docs/design/images/logistics-uk.svg" width="100%" align="top" alt="Drawing of a driver licence with a tick, next to a lorry"></a>
+<a href="https://ollierumbol.github.io/portfolio/experience/#logistics"><picture><source media="(min-width: 1200px)" srcset="docs/design/images/logistics-uk.svg 2x"><img src="docs/design/images/logistics-uk.svg" align="right" alt="Drawing of a driver licence with a tick, next to a lorry"></picture></a>
 
 ### Logistics UK
 
@@ -14,19 +12,15 @@
 Vision, its platform for driver and fleet compliance<br>
 `March 2023 – now`
 
+C# · Azure · SQL Server · React · React&nbsp;Native
+
+[My work at Logistics UK](https://ollierumbol.github.io/portfolio/experience/#logistics)<br clear="all">
+
 - **Delivered two new products to hard deadlines.** Driver licence and grey fleet checks, both on time in 2025.
 - **Helped the same team take on more work.** AI now reads the first email about each Penalty Charge Notice.
 - **Raised the standard.** I introduced Dapper, now used in almost every microservice. I also mentor new starters, and I have been scrum master.
 
-C# · Azure · SQL Server · React · React&nbsp;Native
-
-[My work at Logistics UK](https://ollierumbol.github.io/portfolio/experience/#logistics)
-
-</td></tr></table>
-<picture><img src="docs/design/images/card-gap.svg" width="1" align="left" alt=""></picture>
-<table align="left"><tr><td width="400">
-
-<a href="https://ollierumbol.github.io/portfolio/experience/#pagesuite"><img src="docs/design/images/pagesuite.svg" width="100%" align="top" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown"></a>
+<a href="https://ollierumbol.github.io/portfolio/experience/#pagesuite"><picture><source media="(min-width: 1200px)" srcset="docs/design/images/pagesuite.svg 2x"><img src="docs/design/images/pagesuite.svg" align="right" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown"></picture></a>
 
 ### PageSuite
 
@@ -34,23 +28,17 @@ C# · Azure · SQL Server · React · React&nbsp;Native
 Digital publishing for publishers around the world<br>
 `June 2020 – March 2023`
 
+C# · .NET · AWS · TypeScript
+
+[My work at PageSuite](https://ollierumbol.github.io/portfolio/experience/#pagesuite)<br clear="all">
+
 - **Went from junior developer to leading three teams.** Team lead in under two years, then about 10 people, including a technical lead.
 - **Set the technical direction.** I made the case for modern .NET, and new work used it.
 - **Cut sign-in set-up from days to hours.** I built a single sign-on gateway for every product.
 
-C# · .NET · AWS · TypeScript
-
-[My work at PageSuite](https://ollierumbol.github.io/portfolio/experience/#pagesuite)
-
-</td></tr></table>
-
-<p><br clear="all"></p>
-
 ## Projects
 
-<table align="left"><tr><td width="400">
-
-<a href="https://ollierumbol.github.io/draughtsgame"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/draughts-game-dark.png"><img src="docs/design/images/draughts-game-light.png" width="100%" align="top" alt="A draughts game in progress on the live site"></picture></a>
+<a href="https://ollierumbol.github.io/draughtsgame"><picture><source media="(min-width: 1200px) and (prefers-color-scheme: dark)" srcset="docs/design/images/draughts-game-dark.png 2.842x"><source media="(min-width: 1200px)" srcset="docs/design/images/draughts-game-light.png 2.842x"><source media="(prefers-color-scheme: dark)" srcset="docs/design/images/draughts-game-dark.png"><img src="docs/design/images/draughts-game-light.png" align="right" alt="A draughts game in progress on the live site"></picture></a>
 
 ### Draughts Game
 
@@ -64,13 +52,9 @@ React · TypeScript · C# engine on Azure
 
 Alpha-beta search · Unit and end-to-end tests · CI
 
-[Live site](https://ollierumbol.github.io/draughtsgame) · [Engine code](https://github.com/OllieRumbol/DraughtsGameFunction) · [How it was built](https://github.com/OllieRumbol/draughtsgame/blob/main/docs/spec.md) · [Merged&nbsp;PRs](https://github.com/OllieRumbol/draughtsgame/pulls?q=is%3Apr+is%3Amerged)
+[Live site](https://ollierumbol.github.io/draughtsgame) · [Engine code](https://github.com/OllieRumbol/DraughtsGameFunction) · [How it was built](https://github.com/OllieRumbol/draughtsgame/blob/main/docs/spec.md) · [Merged&nbsp;PRs](https://github.com/OllieRumbol/draughtsgame/pulls?q=is%3Apr+is%3Amerged)<br clear="all">
 
-</td></tr></table>
-<picture><img src="docs/design/images/card-gap.svg" width="1" align="left" alt=""></picture>
-<table align="left"><tr><td width="400">
-
-<a href="https://ollierumbol.github.io/JWTValidator/"><img src="docs/design/images/jwt-validator.png" width="100%" align="top" alt="The home page of the JWT Validator documentation site"></a>
+<a href="https://ollierumbol.github.io/JWTValidator/"><picture><source media="(min-width: 1200px)" srcset="docs/design/images/jwt-validator.png 3.368x"><img src="docs/design/images/jwt-validator.png" align="right" alt="The home page of the JWT Validator documentation site"></picture></a>
 
 ### JWT Validator
 
@@ -82,11 +66,7 @@ C# · .NET 10
 
 Over 3,000 NuGet downloads · Tests · CI
 
-[NuGet](https://www.nuget.org/packages/JWTValidator) · [Docs](https://ollierumbol.github.io/JWTValidator/) · [How it was built](https://github.com/OllieRumbol/ID_Token-JWT_Validator/blob/main/docs/spec.md) · [Merged&nbsp;PRs](https://github.com/OllieRumbol/ID_Token-JWT_Validator/pulls?q=is%3Apr+is%3Amerged)
-
-</td></tr></table>
-
-<p><br clear="all"></p>
+[NuGet](https://www.nuget.org/packages/JWTValidator) · [Docs](https://ollierumbol.github.io/JWTValidator/) · [How it was built](https://github.com/OllieRumbol/ID_Token-JWT_Validator/blob/main/docs/spec.md) · [Merged&nbsp;PRs](https://github.com/OllieRumbol/ID_Token-JWT_Validator/pulls?q=is%3Apr+is%3Amerged)<br clear="all">
 
 ## How I build
 

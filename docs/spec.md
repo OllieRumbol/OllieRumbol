@@ -3,7 +3,7 @@
 > **What this document is for:** It answers *what are we building, and why?* It is agreed before any design or code, and it is the source of truth for requirements.
 
 Status: Approved
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ---
 
@@ -117,7 +117,7 @@ THE PROFILE SHALL show these parts, in this order:
    There is no CV button. A public CV file would expose personal details. The owner decided this on 2026-11-20.
 3. **Experience.** A short section that shows what the owner has led and changed at work. The owner decided on 2026-12-16 that it comes before the projects.
 
-   The section has two job cards, the current job first. They are side by side where there is room for both, and one below the other on a phone or a narrow window. The owner approved the design and the words below on 2026-12-16. The words are used exactly. They replace longer points that were approved earlier the same day.
+   The section has two job cards, the current job first, one below the other. A card has no border. On a wide window the picture is on the right, beside the first words, and the three points are under it at full width. On a phone or a narrow window the picture is above the words. The owner chose this layout on 2026-12-17, in place of two cards with borders, side by side. The owner approved the words below on 2026-12-16. The words are used exactly. They replace longer points that were approved earlier the same day.
 
    Heading: "Experience". Each card has these parts, in this order:
 
@@ -128,10 +128,10 @@ THE PROFILE SHALL show these parts, in this order:
    | Job title | Full Stack Developer | Junior Developer to Backend Team Lead |
    | What the work is | Vision, its platform for driver and fleet compliance | Digital publishing for publishers around the world |
    | Dates, in a small label | March 2023 – now | June 2020 – March 2023 |
-   | Three points | See the first table below | See the second table below |
    | Technologies | C# · Azure · SQL Server · React · React Native | C# · .NET · AWS · TypeScript |
    | Link text | My work at Logistics UK | My work at PageSuite |
    | Links to | <https://ollierumbol.github.io/portfolio/experience/#logistics> | <https://ollierumbol.github.io/portfolio/experience/#pagesuite> |
+   | Three points | See the first table below | See the second table below |
 
    **Logistics UK**
 
@@ -153,7 +153,7 @@ THE PROFILE SHALL show these parts, in this order:
    * The technologies are chosen from the ones the portfolio lists for that job.
    * The section says nothing about an employer that the portfolio does not already publish, except the size of the teams the owner led.
    * It states no measured result that the owner has not supplied.
-4. **Featured project cards.** The heading "Projects", so that the project cards and the job cards do not run together. Then two cards, the Draughts Game first. They are side by side where there is room for both, and one below the other on a phone or a narrow window. Each card has a screenshot of the project, its name, a one-line description, the problem it solves, its stack, a line of facts, and links. The owner chose these projects on 2026-11-20:
+4. **Featured project cards.** The heading "Projects", so that the project cards and the job cards do not run together. Then two cards, the Draughts Game first, one below the other. They have no border. On a wide window the screenshot is on the right, beside the words. On a phone or a narrow window it is above them. The owner chose this layout on 2026-12-17. Each card has a screenshot of the project, its name, a one-line description, the problem it solves, its stack, a line of facts, and links. The owner chose these projects on 2026-11-20:
 
    * Draughts Game: `OllieRumbol/draughtsgame`
    * JWT Validator: `OllieRumbol/ID_Token-JWT_Validator` (the library)
@@ -213,7 +213,7 @@ THE PROFILE SHALL show these parts, in this order:
      | JWT Validator | C# · .NET 10 |
 
    * **The dedication.** The Draughts Game card also has this line, under the description: "Played by my family's house rules, in memory of my grandad, Ernest Rumbol." The owner approved the words on 2026-11-20, and their place on the card on 2026-12-16.
-   * **Screenshots.** Each screenshot is captured from the project's live site, and links to that site. All the screenshots have the same shape, 9 wide by 5 high. The owner approves each screenshot before it is published. The owner decided this on 2026-11-20. On 2026-12-16 the owner chose pictures of the whole page, not a close-up, and approved the three files in `docs/design/images/`.
+   * **Screenshots.** Each screenshot is captured from the project's live site, and links to that site. All the screenshots have the same shape, 9 wide by 5 high. The owner approves each screenshot before it is published. The owner decided this on 2026-11-20. On 2026-12-16 the owner chose pictures of the whole page, not a close-up, and approved the three files in `docs/design/images/`. On 2026-12-17 the owner chose rounded corners and a thin grey outline for them, so that a white screenshot does not fade into a white page.
      * The Draughts Game screenshot shows a game in progress, in a light and a dark version. The rebuilt site has been live since 2026-11-28.
      * The JWT Validator screenshot shows the documentation site home page, which describes version 2.0.0. The site has no dark theme, so the card uses one version in both themes. Checked on 2026-12-16.
 5. **How I build.** A short section that says how the owner works with Claude. The commits in the featured projects already name Claude, so the profile explains who decides what. The owner approved the section, its place after the cards, and these words on 2026-12-16. They are used exactly:
@@ -237,7 +237,6 @@ The pinned repositories and the contribution graph follow, below the README. Git
    * The Draughts Game screenshot: "A draughts game in progress on the live site".
    * The JWT Validator screenshot: "The home page of the JWT Validator documentation site".
    * If a link button is an image, its alt text is the button's text.
-   * An image that only makes space has an empty alt text, so a screen reader skips it.
 4. The words on the job cards and the project cards, and the "How I build" section, are text, not images, so a screen reader can read them and a search can find them.
 5. On a phone, the page has no sideways scrolling. All text, including the text in the banner, is at least 12 pixels in size. The one exception is the small label for the dates on a job card: GitHub shows it at 11.9 pixels.
 
@@ -260,7 +259,7 @@ The pinned repositories and the contribution graph follow, below the README. Git
 
 Each question blocks the section shown. The answers move into that section.
 
-* Q1 Answered on 2026-12-16: the owner approved the words of the experience section, and its design as two job cards (section 5.1.1, item 3).
+* Q1 Answered on 2026-12-16: the owner approved the words of the experience section, and its design as two job cards (section 5.1.1, item 3). On 2026-12-17 the owner chose cards without borders.
 * Q2 Answered on 2026-12-16: the cards show pictures of the whole page (section 5.1.1, item 4).
 * Q3 Answered on 2026-12-16: the dedication to the owner's grandad is on the Draughts Game card (section 5.1.1, item 4).
 * Q4 Answered on 2026-12-16: the profile has no list of recent changes (section 2.3).

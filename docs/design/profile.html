@@ -19,13 +19,18 @@
   * No "Recently shipped" list.
   * The whole page, with the spec.
 
+  Chosen by the owner on 2026-12-17, in place of two cards with borders, side by side:
+  * Cards without borders, one below the other, with the picture on the right. The three points of
+    a job are under the picture, at full width.
+  * Rounded corners and a thin outline on the screenshots.
+
   The text size and the width are GitHub's own, measured on a public profile on 2026-12-16:
   14px text in a column 846px wide.
 
   Where this mockup differs from the real profile:
   * It uses CSS for the layout. GitHub removes inline styles from a README, so the plan
     decides how the real page gets this look.
-  * GitHub draws a card as a table with square corners, and shows its text in one size and colour.
+  * GitHub shows all the text in a card in one size and colour.
   * The bar with the theme button is part of the mockup only.
 -->
 <html lang="en-GB">
@@ -115,18 +120,24 @@
   .dates { font-size: 12px; font-family: var(--mono); padding: 3px 6px; border-radius: 6px; background: var(--label); }
   .more { font-size: 14px; }
 
-  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 400px), 1fr)); gap: 16px; }
-  .card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; display: flex; flex-direction: column; }
-  .screenshot { display: block; padding: 16px 16px 0; }
+  .cards { display: flex; flex-direction: column; gap: 24px; }
+  .card { display: grid; grid-template-columns: 1fr 380px; gap: 16px 20px; align-items: start; }
+  .card ul { grid-column: 1 / -1; }
+  .screenshot { display: block; grid-column: 2; grid-row: 1; }
+  /* Each picture file has an empty strip at the bottom, for the space above the name on a phone. */
   .screenshot img { display: block; width: 100%; height: auto; }
+  @media (max-width: 1199px) {
+    .card { grid-template-columns: 1fr; gap: 8px; }
+    .screenshot { grid-column: 1; }
+  }
   :root[data-theme="light"] .dark-only, :root[data-theme="dark"] .light-only { display: none; }
-  .card-body { padding: 16px; gap: 8px; flex: 1; }
+  .card-body { gap: 8px; }
   .card-name { font-size: 16px; }
   .card-description, .dedication { font-size: 14px; color: var(--text-secondary); }
   .dedication { font-style: italic; }
   .card-stack { font-size: 13px; }
   .card-facts { font-size: 13px; color: var(--text-secondary); }
-  .card-links { font-size: 13px; margin-top: auto; display: flex; flex-wrap: wrap; gap: 4px 12px; }
+  .card-links { font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
   .card-links a { white-space: nowrap; }
 
   .below { max-width: 888px; margin: 16px auto 0; font-size: 12px; color: var(--text-secondary); text-align: center; }
@@ -168,7 +179,7 @@
     <div class="cards">
       <article class="card">
         <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#logistics">
-          <img src="images/logistics-uk.svg" width="380" height="168" alt="Drawing of a driver licence with a tick, next to a lorry">
+          <img src="images/logistics-uk.svg" width="760" height="364" alt="Drawing of a driver licence with a tick, next to a lorry">
         </a>
         <div class="column card-body">
           <p class="heading card-name">Logistics UK</p>
@@ -177,18 +188,18 @@
             <p>Vision, its platform for driver and fleet compliance</p>
             <p><span class="dates">March 2023 – now</span></p>
           </div>
-          <ul class="column">
-            <li><strong>Delivered two new products to hard deadlines.</strong> Driver licence and grey fleet checks, both on time in 2025.</li>
-            <li><strong>Helped the same team take on more work.</strong> AI now reads the first email about each Penalty Charge Notice.</li>
-            <li><strong>Raised the standard.</strong> I introduced Dapper, now used in almost every microservice. I also mentor new starters, and I have been scrum master.</li>
-          </ul>
           <p class="card-stack">C# · Azure · SQL Server · React · React&nbsp;Native</p>
           <p class="card-links"><a href="https://ollierumbol.github.io/portfolio/experience/#logistics">My work at Logistics UK</a></p>
         </div>
+        <ul class="column">
+          <li><strong>Delivered two new products to hard deadlines.</strong> Driver licence and grey fleet checks, both on time in 2025.</li>
+          <li><strong>Helped the same team take on more work.</strong> AI now reads the first email about each Penalty Charge Notice.</li>
+          <li><strong>Raised the standard.</strong> I introduced Dapper, now used in almost every microservice. I also mentor new starters, and I have been scrum master.</li>
+        </ul>
       </article>
       <article class="card">
         <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">
-          <img src="images/pagesuite.svg" width="380" height="168" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown">
+          <img src="images/pagesuite.svg" width="760" height="364" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown">
         </a>
         <div class="column card-body">
           <p class="heading card-name">PageSuite</p>
@@ -197,14 +208,14 @@
             <p>Digital publishing for publishers around the world</p>
             <p><span class="dates">June 2020 – March 2023</span></p>
           </div>
-          <ul class="column">
-            <li><strong>Went from junior developer to leading three teams.</strong> Team lead in under two years, then about 10 people, including a technical lead.</li>
-            <li><strong>Set the technical direction.</strong> I made the case for modern .NET, and new work used it.</li>
-            <li><strong>Cut sign-in set-up from days to hours.</strong> I built a single sign-on gateway for every product.</li>
-          </ul>
           <p class="card-stack">C# · .NET · AWS · TypeScript</p>
           <p class="card-links"><a href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">My work at PageSuite</a></p>
         </div>
+        <ul class="column">
+          <li><strong>Went from junior developer to leading three teams.</strong> Team lead in under two years, then about 10 people, including a technical lead.</li>
+          <li><strong>Set the technical direction.</strong> I made the case for modern .NET, and new work used it.</li>
+          <li><strong>Cut sign-in set-up from days to hours.</strong> I built a single sign-on gateway for every product.</li>
+        </ul>
       </article>
     </div>
   </section>
@@ -214,8 +225,8 @@
     <div class="cards">
     <article class="card">
       <a class="screenshot" href="https://ollierumbol.github.io/draughtsgame">
-        <img class="light-only" src="images/draughts-game-light.png" width="1080" height="600" alt="A draughts game in progress on the live site">
-        <img class="dark-only" src="images/draughts-game-dark.png" width="1080" height="600" alt="A draughts game in progress on the live site">
+        <img class="light-only" src="images/draughts-game-light.png" width="1080" height="640" alt="A draughts game in progress on the live site">
+        <img class="dark-only" src="images/draughts-game-dark.png" width="1080" height="640" alt="A draughts game in progress on the live site">
       </a>
       <div class="column card-body">
         <p class="heading card-name">Draughts Game</p>
@@ -229,7 +240,7 @@
     </article>
     <article class="card">
       <a class="screenshot" href="https://ollierumbol.github.io/JWTValidator/">
-        <img src="images/jwt-validator.png" width="1280" height="711" alt="The home page of the JWT Validator documentation site">
+        <img src="images/jwt-validator.png" width="1280" height="758" alt="The home page of the JWT Validator documentation site">
       </a>
       <div class="column card-body">
         <p class="heading card-name">JWT Validator</p>
