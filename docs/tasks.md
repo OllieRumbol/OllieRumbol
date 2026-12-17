@@ -48,7 +48,7 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row.
     - Evidence: pull request #5.
 
-- [ ] **T3 — Check the live profile**
+- [x] **T3 — Check the live profile**
   - Refs: spec 5.2 items 1, 2 and 5, spec 5.4 item 4, spec 8, plan 3, plan 5.2 checks 7 and 8, plan 7
   - Depends on: T2, merged
   - Done when:
@@ -59,6 +59,6 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
   - Verify: `gh api repos/OllieRumbol/OllieRumbol/readme --jq .path` returns `README.md`. Open `https://github.com/OllieRumbol` at 1280 × 800, signed out, and run plan 5.2 check 7. The owner does plan 5.2 check 8 on a phone.
   - Notes:
     - Plan 5.2 check 7 passed on the live profile on 2026-12-17, signed out, in both themes: the buttons end 390 pixels down, and the window is 800 high.
-    - Plan 5.2 check 8: on 2026-12-17 the owner found the README in the GitHub mobile app and said that everything looks good. The profile there shows only the start, and "more" opens the rest. Open: the owner has not said that they looked in both themes.
+    - Plan 5.2 check 8 passed: on 2026-12-17 the owner looked at the README in the GitHub mobile app, and both themes look good. The profile there shows only the start, and "more" opens the rest.
     - Every item in spec 8 passed in browsers on the live profile on 2026-12-17. After that, the owner approved two small wording changes in "How I build".
     - Evidence: pull request #6.
