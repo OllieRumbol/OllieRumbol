@@ -45,9 +45,9 @@ docs/design/images/          Every image, used by the README and by the mockup
   button-play-draughts.svg     Already there, and button-play-draughts-dark.svg
   draughts-game-light.png      Already there, and draughts-game-dark.png
   jwt-validator.png            Already there
-  picktime.svg                 New
-  whiteboard.png               New, and whiteboard-phone.png
-  skill-csharp.svg             New, and skill-react.svg, skill-typescript.svg,
+  picktime.svg                 Approved
+  whiteboard.png               Approved, and whiteboard-phone.png
+  skill-csharp.svg             Approved, and skill-react.svg, skill-typescript.svg,
                                skill-azure.svg, skill-testing.svg, skill-ci.svg
 ```
 
@@ -67,7 +67,7 @@ Each method was tested on 2026-12-16, and the cards, the whiteboard and the skil
 | Cards | The picture comes first, with `align="right"`, so the words go beside it. `<br clear="all">` after the links ends the part beside the picture. Everything is Markdown except the picture and the line breaks. |
 | Width of a picture | 380 pixels when the window is 1200 pixels wide or more. A `<source media="(min-width: 1200px)">` gives the file a density, such as `3x`, and the browser divides the file's width by it. On a narrower window the same file has no density, so it fills the column and the words go below it. |
 | Space below a picture | Each file has an empty, clear strip at the bottom, 14 pixels high at a width of 380. GitHub removes the attributes that could add this space. Without it, the picture touches the card's name on a phone. |
-| Space between two cards | An empty line at the end of the first card: one more `<br>` after its `<br clear="all">`. A `<br>` on its own line between the cards puts the second name 16 pixels lower than its picture. Without the space, on a window of about 900 to 1199 pixels, the second picture is closer to the card before it than to its own name. |
+| Space between two cards | An empty line at the end of every card except the last: one more `<br>` after its `<br clear="all">`. A `<br>` on its own line between the cards puts the second name 16 pixels lower than its picture. Without the space, on a window of about 900 to 1199 pixels, the second picture is closer to the card before it than to its own name. |
 | Names that stay on one line | `Merged&nbsp;PRs`. With a normal space, it can split over two lines on a phone. |
 | Card pictures | `<picture>` inside a link. The Draughts Game screenshot also has sources for its dark version (see below). The rounded corners and the thin outline of a screenshot are part of its file, because GitHub removes styles. `picktime.svg` is 1140 by 546 pixels, so its density is `3x`. |
 | Whiteboard | `<picture>` inside a link, with `width="100%"`. A `<source media="(max-width: 543px)">` gives the phone version. On a wider window the column is never less than about 380 pixels, so the words of the wide version are 13 pixels or more. |
@@ -119,7 +119,7 @@ The order and the missing space matter. When a visitor fixes GitHub to one theme
 | Banner | One file that adapts to its own width | Its text never shrinks, so it meets spec section 5.2, item 5. One file to edit. | Two files for wide and narrow screens: the text shrinks or grows between the two sizes |
 | Fonts in the SVG files | The viewer's own system fonts, the same list as GitHub | An SVG shown as an image cannot load a font from the web | Put a font in each file: larger files for little gain |
 | Whiteboard files | PNG | [Microsoft's font FAQ](https://learn.microsoft.com/en-us/typography/fonts/font-faq) allows graphic files made with the fonts in Windows. Checked on 2026-12-17. The two files are about 103 and 94 KB. | The letters as shapes in an SVG: about 70 KB of text for one version, and the FAQ names only picture files such as PNG. A font from the web: one more licence to follow. |
-| Source of the whiteboard | `docs/design/whiteboard.html` holds both versions. To change the words, edit the file on a Windows computer and capture both again. | The spec expects the words to change (spec section 5.4, item 6) | Only the PNG files: each change starts from nothing |
+| Source of the whiteboard | `docs/design/whiteboard.html` holds both versions. To change the words, edit the file on a Windows computer and capture both again with Playwright, which is installed in the `draughtsgame` repository. The comment in the file gives the sizes. | The spec expects the words to change (spec section 5.4, item 6) | Only the PNG files: each change starts from nothing |
 | Image folder | `docs/design/images/` | The approved files are there, and the spec names that path. One copy, so the mockup and the profile cannot differ. | A second folder in the root |
 | One file for each picture | The wide and the narrow window use the same file, at a different density | Nothing to keep in step. The clear strip does no harm beside the words. | Two files for each picture: more files to keep in step |
 | Where the layout changes | At a window of 1200 pixels | The column is then 766 pixels wide, or about 750 with a scrollbar, so the words keep about 350 pixels beside the picture | A smaller window: at 1012 the column is 578 pixels, and the words would have about 180 |
@@ -127,13 +127,13 @@ The order and the missing space matter. When a visitor fixes GitHub to one theme
 
 ### 2.4 Design direction
 
-The owner approved the whole page on 2026-12-17. `docs/design/profile.html` shows it. The comment at the top of that file lists each approval.
+The owner approved the whole page on 2026-12-17. `docs/design/profile.html` shows the page, and the comment at the top of that file lists each approval. It is changed to the new page together with `README.md`. The approved drawings are already in `docs/design/images/`.
 
 | Item | Choice |
 | --- | --- |
 | Signature | The draughts board: the banner's pattern, the same pattern behind the Picktime picture and the skill pieces, and the pieces themselves |
 | Type | GitHub's own font and sizes. In the banner: the name at 28 pixels, and the role line in a monospace font at 14 pixels, or 13 on two lines. |
-| Colour | `#2C2C2A` dark, `#854F0B` brown, `#F1EFE8` cream and `#FAC775` amber. The banner's pattern is the brown at 18% opacity, in squares of 20 pixels. The other drawings use the same four colours, the same pattern at 22% opacity, and darker or lighter shades of them for edges. The whiteboard is white, so that it looks like a whiteboard in both themes. Everything else uses GitHub's colours. |
+| Colour | `#2C2C2A` dark, `#854F0B` brown, `#F1EFE8` cream and `#FAC775` amber. The banner's pattern is the brown at 18% opacity, in squares of 20 pixels. The other drawings use the same four colours, the same pattern at 22% opacity, and a few more: `#c9c3b4` and `#c98f3c` for the edges of the pieces, `#c9c3b4` for the frame of the whiteboard, `#1b1b1a` for its ink, `#fff3d6` for a crown on a gold piece, and `#4a4a46` and `#d98e3a` for two rings of the target. The whiteboard is white, so that it looks like a whiteboard in both themes. Everything else uses GitHub's colours. |
 | Button colours | Light theme: text `#1f2328`, border `#d1d9e0`, background `#ffffff`. Dark theme: text `#f0f6fc`, border `#3d444d`, background `#0d1117`. The solid background keeps a light button readable on a dark page, as spec section 5.2, item 2 asks. |
 | Motion | None |
 | Content | The exact words in spec section 5.1.1 |
@@ -162,7 +162,7 @@ Nothing runs, so nothing can fail while the page is shown, except an image or a 
 | Item | Decision |
 | --- | --- |
 | Secrets | None are needed. The staged files are checked before each commit. |
-| Personal details | The page shows only what the spec approves. The PNG files hold no metadata. The three screenshots were checked on 2026-12-16, and the whiteboard files are checked when they are made. |
+| Personal details | The page shows only what the spec approves. The PNG files hold no metadata. All five were checked on 2026-12-17. A whiteboard file is checked again when it is captured again. |
 | SVG files | Drawn by this project, and `whiteboard.html` too. They have no script and load nothing from outside. GitHub also serves them with a policy that blocks scripts. |
 | Outside services | None. No badge, counter or stats service, so no other company sees who visits. |
 | Dependencies | None, so Dependabot has nothing to update. |
@@ -173,13 +173,13 @@ Nothing runs, so nothing can fail while the page is shown, except an image or a 
 
 ### 5.1 Principles
 
-The repository has no test code (section 2.3). Each check runs while the page is built, and its result goes in the pull request. GitHub shows `README.md` on a branch with the same renderer, so most checks run before the page is public on the profile.
+The repository has no test code (section 2.3). Each check runs while the page is built, and its result goes in the pull request. The browser checks use Playwright, which is installed in the `draughtsgame` repository. GitHub shows `README.md` on a branch with the same renderer, so most checks run before the page is public on the profile.
 
 ### 5.2 Checks
 
 | # | Check | When | Spec | Defect it catches |
 | --- | --- | --- | --- | --- |
-| 1 | Every approved word, alt text and link in the spec is in `README.md`, exactly | Before the merge | 5.1.1, 5.2 item 3 | A typing mistake or a lost line |
+| 1 | Every approved word, alt text and link in the spec is in `README.md`, exactly. The words drawn in the whiteboard and the skill pieces are also exact, the pieces are in the right order, and the C# piece has the crown. | Before the merge | 5.1.1, 5.2 item 3 | A typing mistake or a lost line |
 | 2 | Every link answers with status 200. The owner opens the LinkedIn link. | Before the merge | 8 | A broken link |
 | 3 | Every image loads on the branch's own page on github.com | Before the merge | 5.4 item 3 | A wrong path, or an SVG that GitHub refuses |
 | 4 | At 360, 375, 768, 1280 and 1920 pixels, in both themes, in Chromium and WebKit: no sideways scrolling, no parts on top of each other, pictures beside the words or above them, the right version of the whiteboard, text size on a phone. Also 543 and 544 pixels, where the whiteboard changes, and 1199 and 1200 pixels, where the cards change, and with GitHub fixed to one theme. At 1280, the browser shows its scrollbar. | Before the merge | 5.2 items 2 and 5 | A layout that breaks on one size |
@@ -194,8 +194,8 @@ The repository has no test code (section 2.3). Each check runs while the page is
 
 * **Hosting:** GitHub shows the profile. There are no Azure resources.
 * **Cost:** none. The repository is public, and the project uses no paid service.
-* **Deployment:** merging a pull request that has `README.md` puts the page live. So `README.md` goes in the last pull request of the build, after the images.
-* **The planning documents:** they are merged first. They do not change the profile, because there is no `README.md` yet. The first mockup and images were merged with the first spec. The changes of 2026-12-17 are on the branch of the task that builds the page, so the page and its documents go live together. Nothing else in `docs/` is published.
+* **Deployment:** merging a pull request that has `README.md` puts the page live. So the pull request with `README.md` is merged only when every check before the merge has passed.
+* **The planning documents:** they are merged first. They do not change the profile, because there is no `README.md` yet. The first mockup and images were merged with the first spec. The changes of 2026-12-17 are in the same pull request as `README.md`, so the page and its documents go live together. Nothing else in `docs/` is published.
 * **Repository setting:** turn on "Automatically delete head branches". It was off on 2026-12-16. The owner turns it on.
 * **Branch protection:** none, because the repository has no CI.
 

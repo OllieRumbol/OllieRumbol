@@ -28,21 +28,24 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - Evidence: pull request #4.
 
 - [ ] **T2 — Write `README.md` and publish it**
-  - Refs: spec 5.1.1, spec 5.2, spec 5.4, plan 2.2, plan 2.3, plan 4, plan 5.2 checks 1 to 6, plan 6
+  - Refs: spec 5.1.1, spec 5.2, spec 5.3, spec 5.4, spec 8, plan 2.1, plan 2.2, plan 2.3, plan 2.4, plan 4, plan 5.2 checks 1 to 6, plan 6
   - Depends on: T1
   - Done when:
+    - The page uses the drawings the owner approved on 2026-12-17: `picktime.svg`, the two whiteboard files and the six skill pieces. `logistics-uk.svg` and `pagesuite.svg` are deleted.
+    - The new SVG files have no script and load nothing from outside.
+    - `docs/design/profile.html` shows the page in spec 5.1.1, and has no experience section. The comment at its top lists the approvals of 2026-12-17.
     - `README.md` has every part in spec 5.1.1, in that order, with the exact words, links and alt texts.
     - Plan 5.2 checks 1 to 5 pass on the branch, using the HTML that GitHub makes from it.
     - Plan 5.2 check 6 passes on the day of the merge.
-    - The owner has opened the LinkedIn link, and it shows their profile.
-    - The owner has seen pictures of the page at desktop and phone width, in both themes, and approved them. The merge makes the page public.
-  - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
+    - The owner has opened the LinkedIn link, and it shows their profile. This is an owner step.
+    - The owner has seen pictures of the real page at desktop and phone width, in both themes, and approved them. The merge makes the page public.
+    - The title and description of pull request #5 match the new page.
+  - Verify: `gh api "repos/OllieRumbol/OllieRumbol/readme?ref=<task branch>" -H "Accept: application/vnd.github.html"` returns the page. `git ls-files docs/design/images` lists 19 files. The `git grep` command in T1 finds nothing. Run plan 5.2 check 3 on the branch's page on github.com. Run the other checks on the HTML, with the styles of a live GitHub profile and each image path changed to the branch's raw address.
   - Notes:
-    - On 2026-12-17 the owner chose a layout without borders, in place of the cards in tables. The spec, the plan, the mockup and the five pictures changed with it in this task. `card-gap.svg` from T1 is deleted, because nothing uses it.
-    - Other differences from the spec, the plan, the mockup and the approved words: none that need an answer. The links on a project card have " · " between them, and the buttons are 4 pixels apart. Both are in the whole-page picture that the owner approved on 2026-12-16.
+    - On 2026-12-17 the owner chose cards without borders, then a page with projects first and no experience section. The spec and the plan changed with it, on this task's branch. `card-gap.svg` from T1 is deleted, because nothing uses it.
+    - The branch and pull request #5 still hold the earlier page, with the experience section. Do not merge it until this task is ticked.
     - The owner opened the LinkedIn link on 2026-12-17, and it shows their profile. LinkedIn refuses automated requests.
-    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row. In the GitHub mobile app, check that each picture is above its words.
-    - Waiting for the owner: approve the pictures of the page. The task is not ticked until then.
+    - For T3: in a 360-pixel window on a desktop computer, the scrollbar moves the third button to a second row. Phones from 360 pixels show all three on one row.
 
 - [ ] **T3 — Check the live profile**
   - Refs: spec 5.2 items 1, 2 and 5, spec 5.4 item 4, spec 8, plan 3, plan 5.2 checks 7 and 8, plan 7
@@ -50,6 +53,7 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
   - Done when:
     - Plan 5.2 check 7 passes on the live profile.
     - The owner has looked at the profile in the GitHub mobile app, in the light and dark themes (plan 5.2 check 8). Each fault is fixed, or the owner accepts it.
+    - In the app, each picture is above its words, the banner shows one layout, and the owner can read every word on the whiteboard and the skill pieces without zooming.
     - Every item in spec 8 is true.
-  - Verify: `gh api repos/OllieRumbol/OllieRumbol/readme --jq .path` returns `README.md`. Open `https://github.com/OllieRumbol` at 1280 × 800, signed out, and run plan 5.2 check 7.
+  - Verify: `gh api repos/OllieRumbol/OllieRumbol/readme --jq .path` returns `README.md`. Open `https://github.com/OllieRumbol` at 1280 × 800, signed out, and run plan 5.2 check 7. The owner does plan 5.2 check 8 on a phone.
   - Notes:

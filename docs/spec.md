@@ -15,7 +15,7 @@ The owner's GitHub profile page is often the first thing an employer sees after 
 2. Why they build it, and where to see it running.
 3. Which skills they use, with the code that shows each one.
 
-The profile works with the owner's CV, portfolio and LinkedIn page, and does not repeat them. These three have different jobs:
+The profile works with the owner's CV, portfolio and LinkedIn page, and does not repeat them. The CV, the portfolio and the profile each have a different job:
 
 | Place | Its job |
 | --- | --- |
@@ -88,7 +88,7 @@ The profile links to the portfolio for work history (section 5.1.1, item 3).
 
 1. **A clear pitch first.** On a desktop browser, an employer sees the owner's role, stack and links before they scroll.
 2. **Projects first.** The projects come before every other section, and nothing on the page repeats the owner's work history.
-3. **Claims that can be checked.** Every statement on the profile has a public source: the owner's portfolio, a repository, or the package's page on NuGet. The one exception is why the owner built Picktime Automation, which the owner approved (section 5.1.1, item 4).
+3. **Claims that can be checked.** Every statement on the profile has a public source: the owner's portfolio, a repository, or the package's page on NuGet.
 4. **Little upkeep.** The profile has no part that changes by itself or needs a scheduled job. The owner edits it when there is something new to show. "What's next" is the part that needs it most: it changes when one of its projects is finished, or the plans change.
 5. **No new cost.** The project adds no paid service and no new charge.
 
@@ -184,7 +184,7 @@ THE PROFILE SHALL show these parts, in this order:
      | --- | --- | --- | --- |
      | Draughts Game | No ready-made engine plays these rules, so I built one. On Hard, it searches as deep as it can in one second. | Under the dedication | The portfolio's Projects page, and the engine's README |
      | JWT Validator | Microsoft's own types for this are powerful, but hard to use correctly. | Under the description | The portfolio's Projects page |
-     | Picktime Automation | Booking by hand meant being awake at midnight three times a week, from October to March. | Under the description | The midnight opening, the three runs a week and the season are in the project's spec. The owner approved the rest. |
+     | Picktime Automation | Booking by hand meant being awake at midnight three times a week, from October to March. | Under the description | The portfolio's Projects page, checked on 2026-12-17 |
 
    * **Facts lines.** The owner approved the first two on 2026-12-16, and the third on 2026-12-17. They replace the lines approved on 2026-11-20. They hold no counts that go out of date. "Over 3,000" stays true, because the total on NuGet only goes up. The total can include automated downloads, so the profile never calls it a number of users.
 
@@ -232,7 +232,7 @@ THE PROFILE SHALL show these parts, in this order:
 
    * Heading: "How I build"
    * Text: "I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when it is done. I approve the specification, plan and tasks before any code. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason."
-   * Links, in this order. The owner approved the second on 2026-12-17:
+   * Links, in this order, with " · " between them. The owner approved the second on 2026-12-17:
      * "Read how I work with Claude", to <https://ollierumbol.github.io/portfolio/claude/>.
      * "See one real pull request", to <https://github.com/OllieRumbol/DraughtsGameFunction/pull/34>.
 
