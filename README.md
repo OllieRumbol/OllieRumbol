@@ -64,7 +64,7 @@ React · TypeScript · C# engine on Azure
 
 Alpha-beta search · Unit and end-to-end tests · CI
 
-[Live site](https://ollierumbol.github.io/draughtsgame) · [Engine code](https://github.com/OllieRumbol/DraughtsGameFunction) · [How it was built](https://github.com/OllieRumbol/draughtsgame/blob/main/docs/spec.md) · [Merged PRs](https://github.com/OllieRumbol/draughtsgame/pulls?q=is%3Apr+is%3Amerged)
+[Live site](https://ollierumbol.github.io/draughtsgame) · [Engine code](https://github.com/OllieRumbol/DraughtsGameFunction) · [How it was built](https://github.com/OllieRumbol/draughtsgame/blob/main/docs/spec.md) · [Merged&nbsp;PRs](https://github.com/OllieRumbol/draughtsgame/pulls?q=is%3Apr+is%3Amerged)
 
 </td></tr></table>
 <picture><img src="docs/design/images/card-gap.svg" width="1" align="left" alt=""></picture>
@@ -82,7 +82,7 @@ C# · .NET 10
 
 Over 3,000 NuGet downloads · Tests · CI
 
-[NuGet](https://www.nuget.org/packages/JWTValidator) · [Docs](https://ollierumbol.github.io/JWTValidator/) · [How it was built](https://github.com/OllieRumbol/ID_Token-JWT_Validator/blob/main/docs/spec.md) · [Merged PRs](https://github.com/OllieRumbol/ID_Token-JWT_Validator/pulls?q=is%3Apr+is%3Amerged)
+[NuGet](https://www.nuget.org/packages/JWTValidator) · [Docs](https://ollierumbol.github.io/JWTValidator/) · [How it was built](https://github.com/OllieRumbol/ID_Token-JWT_Validator/blob/main/docs/spec.md) · [Merged&nbsp;PRs](https://github.com/OllieRumbol/ID_Token-JWT_Validator/pulls?q=is%3Apr+is%3Amerged)
 
 </td></tr></table>
 
