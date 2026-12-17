@@ -2,7 +2,7 @@
 
 > **What this document is for:** It answers *what do we do next?* It splits the approved design into small, verifiable steps and tracks progress against them.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ## Phase 1 — Build and publish the profile
 
@@ -10,7 +10,7 @@ Goal: `https://github.com/OllieRumbol` shows the approved profile, and every che
 
 The repository has no test code (plan section 2.3). Scripts that run the checks stay out of the repository. Each pull request holds the results, with the widths, themes and browsers they cover.
 
-- [ ] **T1 — Draw the banner, the buttons and the spacing image**
+- [x] **T1 — Draw the banner, the buttons and the spacing image**
   - Refs: spec 5.1.1 items 1 and 2, spec 5.2 items 2 and 5, plan 2.1, plan 2.2, plan 2.4, plan 4, plan 5.2 check 5
   - Depends on: the three planning documents, the mockup and the five approved images are on `main` (plan 6)
   - Done when:
@@ -22,6 +22,10 @@ The repository has no test code (plan section 2.3). Scripts that run the checks 
     - "Automatically delete head branches" is on. The owner turns it on (plan 6).
   - Verify: `git grep -nEi "<script|<image|<foreignObject|href=|@import|url\(['\"]?(http|//)" -- "docs/design/images/*.svg"` finds nothing. `git ls-files docs/design/images` lists 13 files. `gh api repos/OllieRumbol/OllieRumbol --jq .delete_branch_on_merge` returns `true` after the owner's step.
   - Notes:
+    - Differences from the spec, the plan and the mockup: none that need an answer. The banner is 112 pixels high (plan 2.2). The mockup is 108 on a desktop and 129 on a phone. The space between the lines of text is the mockup's: 25 pixels, and 21 between the two role lines on a phone.
+    - For T2: the three buttons and two spaces are 276 pixels wide. The narrowest column tested is 278, so use one space between them and no margin.
+    - For T3, from the review: in the GitHub mobile app, check that the banner shows one layout, not two on top of each other.
+    - Evidence: pull request #4.
 
 - [ ] **T2 — Write `README.md` and publish it**
   - Refs: spec 5.1.1, spec 5.2, spec 5.4, plan 2.2, plan 2.3, plan 4, plan 5.2 checks 1 to 6, plan 6
