@@ -12,18 +12,21 @@
     two cards, because they have no borders to keep them apart.
 
   Approved by the owner on 2026-12-16:
-  * The experience section: two job cards, with their pictures and words.
-  * The "How I build" section, after the cards.
+  * The "How I build" section.
   * The screenshots, the problem lines and the facts lines on the two project cards.
   * The dedication on the Draughts Game card.
   * The dark theme. The banner keeps the same colours.
   * No "Recently shipped" list.
-  * The whole page, with the spec.
 
-  Chosen by the owner on 2026-12-17, in place of two cards with borders, side by side:
-  * Cards without borders, one below the other, with the picture on the right. The three points of
-    a job are under the picture, at full width.
+  Approved by the owner on 2026-12-17:
+  * Cards without borders, one below the other, with the picture on the right.
   * Rounded corners and a thin outline on the screenshots.
+  * Projects first, and no experience section.
+  * The opening line, the Picktime Automation card and its picture.
+  * "What's next" as a whiteboard, drawn in whiteboard.html.
+  * "Skills" as six draughts pieces that link to code.
+  * The second link under "How I build".
+  * The whole page, with the spec, the plan and the tasks.
 
   The text size and the width are GitHub's own, measured on a public profile on 2026-12-16:
   14px text in a column 846px wide.
@@ -49,7 +52,6 @@
     --text-secondary: light-dark(#59636e, #9198a1);
     --link: light-dark(#0969da, #4493f8);
     --border: light-dark(#d1d9e0, #3d444d);
-    --label: light-dark(#eff1f3, #212830);
 
     /* This project's colours. They are the same in both themes. */
     --banner: #2C2C2A;
@@ -116,14 +118,10 @@
   .buttons { display: flex; gap: 8px; flex-wrap: wrap; }
   .button { font-size: 14px; padding: 5px 12px; border: 1px solid var(--border); border-radius: 6px; color: var(--text); white-space: nowrap; }
 
-  .experience { gap: 16px; }
-  .experience ul { padding-left: 20px; gap: 8px; }
-  .dates { font-size: 12px; font-family: var(--mono); padding: 3px 6px; border-radius: 6px; background: var(--label); }
-  .more { font-size: 14px; }
+  .part { gap: 16px; }
 
   .cards { display: flex; flex-direction: column; gap: 40px; }
   .card { display: grid; grid-template-columns: 1fr 380px; gap: 16px 20px; align-items: start; }
-  .card ul { grid-column: 1 / -1; }
   .screenshot { display: block; grid-column: 2; grid-row: 1; }
   /* Each picture file has an empty strip at the bottom, for the space above the name on a phone. */
   .screenshot img { display: block; width: 100%; height: auto; }
@@ -140,6 +138,11 @@
   .card-facts { font-size: 13px; color: var(--text-secondary); }
   .card-links { font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 12px; }
   .card-links a { white-space: nowrap; }
+  .more { font-size: 14px; }
+
+  .whiteboard, .whiteboard img { display: block; width: 100%; height: auto; }
+  .skills { display: flex; flex-wrap: wrap; gap: 4px; }
+  .skills img { display: block; }
 
   .below { max-width: 888px; margin: 16px auto 0; font-size: 12px; color: var(--text-secondary); text-align: center; }
 </style>
@@ -175,53 +178,9 @@
     <a class="button" href="https://ollierumbol.github.io/draughtsgame">Play draughts</a>
   </nav>
 
-  <section class="column experience" aria-label="Experience">
-    <p class="heading section-heading">Experience</p>
-    <div class="cards">
-      <article class="card">
-        <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#logistics">
-          <img src="images/logistics-uk.svg" width="1140" height="546" alt="Drawing of a driver licence with a tick, next to a lorry">
-        </a>
-        <div class="column card-body">
-          <p class="heading card-name">Logistics UK</p>
-          <div class="job">
-            <p><strong>Full Stack Developer</strong></p>
-            <p>Vision, its platform for driver and fleet compliance</p>
-            <p><span class="dates">March 2023 – now</span></p>
-          </div>
-          <p class="card-stack">C# · Azure · SQL Server · React · React&nbsp;Native</p>
-          <p class="card-links"><a href="https://ollierumbol.github.io/portfolio/experience/#logistics">My work at Logistics UK</a></p>
-        </div>
-        <ul class="column">
-          <li><strong>Delivered two new products to hard deadlines.</strong> Driver licence and grey fleet checks, both on time in 2025.</li>
-          <li><strong>Helped the same team take on more work.</strong> AI now reads the first email about each Penalty Charge Notice.</li>
-          <li><strong>Raised the standard.</strong> I introduced Dapper, now used in almost every microservice. I also mentor new starters, and I have been scrum master.</li>
-        </ul>
-      </article>
-      <article class="card">
-        <a class="screenshot" href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">
-          <img src="images/pagesuite.svg" width="1140" height="546" alt="Drawing of newspapers, a sign-in screen and a stack of draughts pieces with a crown">
-        </a>
-        <div class="column card-body">
-          <p class="heading card-name">PageSuite</p>
-          <div class="job">
-            <p><strong>Junior Developer to Backend Team Lead</strong></p>
-            <p>Digital publishing for publishers around the world</p>
-            <p><span class="dates">June 2020 – March 2023</span></p>
-          </div>
-          <p class="card-stack">C# · .NET · AWS · TypeScript</p>
-          <p class="card-links"><a href="https://ollierumbol.github.io/portfolio/experience/#pagesuite">My work at PageSuite</a></p>
-        </div>
-        <ul class="column">
-          <li><strong>Went from junior developer to leading three teams.</strong> Team lead in under two years, then about 10 people, including a technical lead.</li>
-          <li><strong>Set the technical direction.</strong> I made the case for modern .NET, and new work used it.</li>
-          <li><strong>Cut sign-in set-up from days to hours.</strong> I built a single sign-on gateway for every product.</li>
-        </ul>
-      </article>
-    </div>
-  </section>
+  <p>These are the things I build myself, and why. For my work history, see my <a href="https://ollierumbol.github.io/portfolio/">portfolio</a>.</p>
 
-  <section class="column experience" aria-label="Projects">
+  <section class="column part" aria-label="Projects">
     <p class="heading section-heading">Projects</p>
     <div class="cards">
     <article class="card">
@@ -252,13 +211,49 @@
         <p class="card-links"><a href="https://www.nuget.org/packages/JWTValidator">NuGet</a><a href="https://ollierumbol.github.io/JWTValidator/">Docs</a><a href="https://github.com/OllieRumbol/ID_Token-JWT_Validator/blob/main/docs/spec.md">How it was built</a><a href="https://github.com/OllieRumbol/ID_Token-JWT_Validator/pulls?q=is%3Apr+is%3Amerged">Merged PRs</a></p>
       </div>
     </article>
+    <article class="card">
+      <a class="screenshot" href="https://github.com/OllieRumbol/PicktimeAutomation">
+        <img src="images/picktime.svg" width="1140" height="546" alt="Drawing of an archery target with an arrow in the centre, next to a clock at five past midnight">
+      </a>
+      <div class="column card-body">
+        <p class="heading card-name">Picktime Automation</p>
+        <p class="card-description">Books my archery club's indoor targets minutes after they open, so I never book by hand.</p>
+        <p class="card-description">Booking by hand meant being awake at midnight three times a week, from October to March.</p>
+        <p class="card-stack">C# · .NET 10 · Azure Functions</p>
+        <p class="card-facts">Timer trigger · Unit tests · CI</p>
+        <p class="card-links"><a href="https://github.com/OllieRumbol/PicktimeAutomation">Code</a><a href="https://github.com/OllieRumbol/PicktimeAutomation/blob/main/docs/spec.md">How it was built</a><a href="https://github.com/OllieRumbol/PicktimeAutomation/pulls?q=is%3Apr+is%3Amerged">Merged PRs</a></p>
+      </div>
+    </article>
     </div>
   </section>
 
-  <section class="column experience how" aria-label="How I build">
+  <section class="column part" aria-label="What's next">
+    <p class="heading section-heading">What's next</p>
+    <a class="whiteboard" href="https://github.com/OllieRumbol/TrackpadWhiteboard">
+      <picture>
+        <source media="(max-width: 543px)" srcset="images/whiteboard-phone.png">
+        <img src="images/whiteboard.png" alt="Whiteboard with a handwritten list. Next up: Trackpad Whiteboard, write with one finger. Draughts, let men take kings.">
+      </picture>
+    </a>
+  </section>
+
+  <section class="column part" aria-label="Skills">
+    <p class="heading section-heading">Skills</p>
+    <p>Choose a piece to see the code.</p>
+    <div class="skills">
+      <a href="https://github.com/OllieRumbol/DraughtsGameFunction/blob/master/DraughtsGameFunctionService/Engine/GameTreeSearch.cs"><img src="images/skill-csharp.svg" width="134" height="142" alt="C#: The draughts engine"></a>
+      <a href="https://github.com/OllieRumbol/draughtsgame/blob/main/src/components/board/Board.tsx"><img src="images/skill-react.svg" width="134" height="142" alt="React: The game board"></a>
+      <a href="https://github.com/OllieRumbol/draughtsgame/blob/main/src/game/rules.ts"><img src="images/skill-typescript.svg" width="134" height="142" alt="TypeScript: The game rules"></a>
+      <a href="https://github.com/OllieRumbol/PicktimeAutomation/blob/main/PicktimeAutomation/PicktimeAutomation.AzureFunctions/TargetBookingFunction.cs"><img src="images/skill-azure.svg" width="134" height="142" alt="Azure: The bookings"></a>
+      <a href="https://github.com/OllieRumbol/draughtsgame/tree/main/e2e"><img src="images/skill-testing.svg" width="134" height="142" alt="Testing: In real browsers"></a>
+      <a href="https://github.com/OllieRumbol/draughtsgame/blob/main/.github/workflows/ci.yml"><img src="images/skill-ci.svg" width="134" height="142" alt="CI: On every change"></a>
+    </div>
+  </section>
+
+  <section class="column part" aria-label="How I build">
     <p class="heading section-heading">How I build</p>
     <p>I build my own projects with Claude Code, and I decide what it builds, how it builds it, and when it is done. I approve the specification, plan and tasks before any code. On the Draughts Game engine, that meant 35 pull requests and 182 review findings, each one fixed or declined with a reason.</p>
-    <p class="more"><a href="https://ollierumbol.github.io/portfolio/claude/">Read how I work with Claude</a></p>
+    <p class="card-links more"><a href="https://ollierumbol.github.io/portfolio/claude/">Read how I work with Claude</a><a href="https://github.com/OllieRumbol/DraughtsGameFunction/pull/34">See one real pull request</a></p>
   </section>
 </main>
 
